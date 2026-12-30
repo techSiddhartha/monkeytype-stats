@@ -1,6 +1,6 @@
 # Monkeytype Stats
 
-Last updated: Wed Dec 30 04:46:15 UTC 2026
+Last updated: Wed Dec 30 13:35:49 UTC 2026
 
 ```json
-{"message":"Personal stats retrieved","data":{"_id":"6a596cfa83b263bd0c1ca542","completedTests":29,"startedTests":30,"timeTyping":2152.11}}```
+{"message":"This ApeKey was blocked because it may have been exposed in a security incident. Create a new key in your account settings: https://monkeytype.com/account-settings?tab=apeKeys","data":{"uid":""}}```
